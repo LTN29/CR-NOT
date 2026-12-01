@@ -41,6 +41,29 @@ export const legalEntity = {
   taxId: '0109843713',
   // TODO: populate these from approved company data; do not guess.
   address: null as string | null,
-  hotline: null as string | null,
-  email: null as string | null,
+  // Customer care published on SIMI.vn.
+  hotline: '0849 427 333' as string | null,
+  email: 'support@simigo.vn' as string | null,
+} as const;
+
+/** Contact, stores and help pages as published on SIMI.vn. */
+export const contact = {
+  hotline: '0849 427 333',
+  hotlineHref: 'tel:0849427333',
+  email: 'support@simigo.vn',
+  zaloUrl: 'https://zalo.me/4474186527537256538',
+  brandPageUrl: `${SIMI_BASE_URL}/crenot`,
+  guidesUrl: `${SIMI_BASE_URL}/blogs/huong-dan-su-dung`,
+  returnsUrl: `${SIMI_BASE_URL}/pages/chinh-sach-doi-tra`,
+  contactUrl: `${SIMI_BASE_URL}/pages/lien-he`,
+  stores: [
+    { city: 'store_hanoi', address: '127 Nguyễn Chí Thanh, Láng, Hà Nội' },
+    { city: 'store_hcm', address: '347/50 Lê Văn Thọ, Thông Tây Hội, Hồ Chí Minh' },
+  ],
+} as const;
+
+export const socialLinks = {
+  facebook: 'https://www.facebook.com/crenot.vn',
+  instagram: 'https://www.instagram.com/crenotvietnam.official/',
+  youtube: 'https://www.youtube.com/@crenot.vietnam',
 } as const;

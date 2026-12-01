@@ -121,6 +121,12 @@ const baseDictionaries = {
       stat3: "Đồng hành sức khoẻ"
     },
     footer: {
+      contact: "Liên Hệ",
+      zalo: "Chat Zalo OA",
+      hours: "Hỗ trợ qua Zalo OA 8:00–17:00",
+      store: "Cửa hàng {city}",
+      store_hanoi: "Hà Nội",
+      store_hcm: "TP. Hồ Chí Minh",
       brand_desc: "CRÉNOT kiến tạo một phong cách sống hiện đại, kết hợp giữa công nghệ thông minh, sức khỏe và sắc đẹp.",
       products: "Sản Phẩm",
       prod1: "Máy Triệt Lông",
@@ -249,6 +255,12 @@ const baseDictionaries = {
       stat3: "Health Companion"
     },
     footer: {
+      contact: "Contact",
+      zalo: "Chat on Zalo OA",
+      hours: "Zalo OA support 8:00–17:00 (GMT+7)",
+      store: "{city} store",
+      store_hanoi: "Hanoi",
+      store_hcm: "Ho Chi Minh City",
       brand_desc: "CRÉNOT creates a modern lifestyle, combining smart technology, health, and beauty.",
       products: "Products",
       prod1: "Hair Removal",
@@ -377,6 +389,12 @@ const baseDictionaries = {
       stat3: "健康のパートナー"
     },
     footer: {
+      contact: "お問い合わせ",
+      zalo: "Zalo OAでチャット",
+      hours: "Zalo OAサポート 8:00〜17:00（ベトナム時間）",
+      store: "{city}店",
+      store_hanoi: "ハノイ",
+      store_hcm: "ホーチミン市",
       brand_desc: "CRÉNOTはスマートテクノロジー、健康、そして美容を組み合わせたモダンなライフスタイルを創造します。",
       products: "製品情報",
       prod1: "脱毛器",

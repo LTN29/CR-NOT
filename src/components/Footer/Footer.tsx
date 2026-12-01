@@ -2,7 +2,7 @@ import { Fragment } from 'react';
 import { Link } from 'react-router-dom';
 import styles from './Footer.module.css';
 import { useLanguage } from '../../contexts/LanguageContext';
-import { SIMI_BASE_URL, SIMI_PRIVACY_POLICY_URL, legalEntity } from '../../config';
+import { SIMI_BASE_URL, SIMI_PRIVACY_POLICY_URL, contact, legalEntity, socialLinks } from '../../config';
 
 export default function Footer() {
   const { t, lp } = useLanguage();
@@ -24,7 +24,7 @@ export default function Footer() {
             <ul className={styles.list}>
               <li><Link to={lp('/product/x3')} className={styles.link}>{t('footer.prod1')}</Link></li>
               <li><Link to={lp('/product/i8')} className={styles.link}>{t('footer.prod2')}</Link></li>
-              <li><a href={SIMI_BASE_URL} target="_blank" rel="noopener noreferrer" className={styles.link}>{t('footer.prod3')}</a></li>
+              <li><a href={contact.brandPageUrl} target="_blank" rel="noopener noreferrer" className={styles.link}>{t('footer.prod3')}</a></li>
             </ul>
           </div>
           
@@ -32,18 +32,24 @@ export default function Footer() {
             <h4 className={styles.title}>{t('footer.support')}</h4>
             <ul className={styles.list}>
               <li><a href="https://baohanh.simi.vn" target="_blank" rel="noopener noreferrer" className={styles.link}>{t('footer.sup1')}</a></li>
-              <li><a href="#" className={styles.link}>{t('footer.sup2')}</a></li>
-              <li><a href="#" className={styles.link}>{t('footer.sup3')}</a></li>
-              <li><a href="#" className={styles.link}>{t('footer.sup4')}</a></li>
+              <li><a href={contact.guidesUrl} target="_blank" rel="noopener noreferrer" className={styles.link}>{t('footer.sup2')}</a></li>
+              <li><a href={contact.returnsUrl} target="_blank" rel="noopener noreferrer" className={styles.link}>{t('footer.sup3')}</a></li>
+              <li><a href={contact.contactUrl} target="_blank" rel="noopener noreferrer" className={styles.link}>{t('footer.sup4')}</a></li>
             </ul>
           </div>
           
           <div>
             <h4 className={styles.title}>{t('footer.connect')}</h4>
             <ul className={styles.list}>
-              <li><a href="#" className={styles.link}>Facebook</a></li>
-              <li><a href="#" className={styles.link}>Instagram</a></li>
-              <li><a href="#" className={styles.link}>YouTube</a></li>
+              <li><a href={socialLinks.facebook} target="_blank" rel="noopener noreferrer" className={styles.link}>Facebook</a></li>
+              <li><a href={socialLinks.instagram} target="_blank" rel="noopener noreferrer" className={styles.link}>Instagram</a></li>
+              <li><a href={socialLinks.youtube} target="_blank" rel="noopener noreferrer" className={styles.link}>YouTube</a></li>
+              <li><a href={contact.zaloUrl} target="_blank" rel="noopener noreferrer" className={styles.link}>{t('footer.zalo')}</a></li>
+            </ul>
+            <ul className={styles.contactList}>
+              <li>{t('footer.hotline')}: <a href={contact.hotlineHref} className={styles.contactStrong}>{contact.hotline}</a></li>
+              <li>{t('footer.email')}: <a href={`mailto:${contact.email}`} className={styles.link}>{contact.email}</a></li>
+              <li className={styles.contactNote}>{t('footer.hours')}</li>
             </ul>
           </div>
         </div>
@@ -68,6 +74,9 @@ export default function Footer() {
             {legalEntity.address && <span>{t('footer.address')}: {legalEntity.address}</span>}
             {legalEntity.hotline && <span>{t('footer.hotline')}: {legalEntity.hotline}</span>}
             {legalEntity.email && <span>{t('footer.email')}: {legalEntity.email}</span>}
+            {contact.stores.map((store) => (
+              <span key={store.city}>{String(t('footer.store')).replace('{city}', String(t(`footer.${store.city}`)))}: {store.address}</span>
+            ))}
           </div>
         </section>
 

@@ -170,7 +170,7 @@ export const productContent: ProductContent[] = [
   },
   {
     id: 'x6',
-    simiUrl: 'https://simi.vn/can-dien-tu-suc-khoe-cao-cap-crenot-gofit-x6-pr',
+    simiUrl: 'https://simi.vn/can-dien-tu-suc-khoe-cao-cap-crenot-gofit-x6-pro',
     image: '/images/X6/crenot-x6-1.webp',
     images: frames('X6', 'crenot-x6', 7),
     text: {

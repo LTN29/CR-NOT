@@ -4,7 +4,7 @@
  * <DocumentHead> in the browser, so both always agree.
  */
 import { translate } from '../contexts/LanguageContext';
-import { getImageUrl, legalEntity } from '../config';
+import { contact, getImageUrl, legalEntity, socialLinks } from '../config';
 import { absoluteUrl, HTML_LANG, LANGS, SITE_URL, splitLangPath, type Lang } from '../content/lang';
 import { productContent, getProductContent } from '../content/products';
 import { AUTHOR, getPostContent, postContent, postText } from '../content/posts';
@@ -51,6 +51,15 @@ const organization = {
   url: SITE_URL,
   logo: LOGO,
   description: HOME.en.description,
+  sameAs: Object.values(socialLinks),
+  contactPoint: {
+    '@type': 'ContactPoint',
+    contactType: 'customer service',
+    telephone: '+84849427333',
+    email: contact.email,
+    areaServed: 'VN',
+    availableLanguage: ['Vietnamese'],
+  },
   parentOrganization: { '@type': 'Organization', name: legalEntity.name, taxID: legalEntity.taxId },
 };
 
